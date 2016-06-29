@@ -1,5 +1,3 @@
-Welcome to the JZNavigationExtension wiki!
-
 ###关于几个API的使用说明：
 
 	jz_wantsNavigationBarVisible
