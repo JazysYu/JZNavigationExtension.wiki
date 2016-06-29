@@ -34,4 +34,4 @@ Welcome to the JZNavigationExtension wiki!
 	C.jz_wantsNavigationBarVisible = YES; //C与D相邻且jz_wantsNavigationBarVisible值不同
 	E.jz_wantsNavigationBarVisible = YES; //D与E相邻且jz_wantsNavigationBarVisible值不同
 
-对于C、E设置的代码也完全可以写在能拿到它们实例的D控制器里，而不需要分散设置。
+对于C、E设置的代码也完全可以写在能拿到它们实例的D控制器里，而不需要分散设置。a
