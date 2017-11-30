@@ -3,7 +3,7 @@
 	jz_wantsNavigationBarVisible
 	jz_navigationBarBackgroundAlpha
 	jz_navigationBarTintColor
-        jz_navigationInteractivePopGestureEnabled
+	jz_navigationInteractivePopGestureEnabled
 	
 这几个API行为一致，如果从来没有设置过某一个属性，那么就读导航控制器的该属性值作为默认值，如果导航控制器也没有设置过该属性，那么它们不会做任何操作。所以可以通过设置导航控制器的其中一个属性作为全局的配置。
 
